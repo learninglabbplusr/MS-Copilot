@@ -1,0 +1,35 @@
+{
+  "version": "3.104.35448.0",
+  "course_id": "6icicKFbRnR",
+  "title": "Unbenannt1",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "Intro-Szene"
+    },
+    {
+      "title": "K3 - QUIZ & FESTIGUNG"
+    }
+  ],
+  "slides": [
+    {
+      "id": "6fomNKDbadh",
+      "title": "Intro-Folie",
+      "scene_index": "1.1"
+    },
+    {
+      "id": "6DXyJJkBYjF",
+      "title": "Abmoderation",
+      "scene_index": "2.1"
+    }
+  ],
+  "player": {
+    "name": "unified",
+    "width": 1220,
+    "height": 658
+  },
+  "stage": {
+    "width": 960,
+    "height": 540
+  }
+}
